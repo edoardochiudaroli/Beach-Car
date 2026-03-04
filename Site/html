@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Beach Car</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background-color: #f4f4f4;
+            line-height: 1.6;
+        }
+
+        /* HERO SECTION */
+        .hero {
+            position: relative;
+            height: 100vh;
+            overflow: hidden;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .hero video {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            min-width: 100%;
+            min-height: 100%;
+            transform: translate(-50%, -50%);
+            object-fit: cover;
+            z-index: -1;
+        }
+
+        .hero h1 {
+            font-size: 80px;
+            color: white;
+            text-transform: uppercase;
+            background: rgba(0, 0, 0, 0.6);
+            padding: 20px 40px;
+            border-radius: 10px;
+        }
+
+        /* TEXT SECTIONS */
+        .content-section {
+            padding: 60px 20px;
+            text-align: center;
+            background: white;
+        }
+
+        .content-section h2 {
+            font-size: 36px;
+            margin-bottom: 20px;
+            color: #333;
+        }
+
+        .content-section p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 18px;
+            color: #555;
+        }
+
+        /* IMAGE SECTION */
+        .gallery {
+            padding: 50px;
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+            background: #f9f9f9;
+        }
+
+        .gallery img {
+            width: 300px;
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .gallery img:hover {
+            transform: scale(1.05);
+        }
+
+        /* FOOTER */
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #222;
+            color: white;
+            font-size: 18px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <video autoplay muted loop>
+            <source src="video.mp4" type="video/mp4">
+            Your browser does not support HTML5 video.
+        </video>
+        <h1>Beach Car</h1>
+    </section>
+
+    <!-- MAIN FEATURE SECTION -->
+    <section class="content-section">
+        <h2>Main Feature</h2>
+        <p>
+            Write here the main feature of your Beach Car project.
+            Example: Our Beach Car is specially designed to drive smoothly
+            on sand, combining power, stability, and modern design.
+        </p>
+    </section>
+
+    <!-- HOW WE CREATED IT SECTION -->
+    <section class="content-section">
+        <h2>How We Created It</h2>
+        <p>
+            Write here how you created the project.
+            Example: We designed the model using engineering principles,
+            selected durable materials, and tested it on different beach terrains
+            to ensure maximum performance and safety.
+        </p>
+    </section>
+
+    <!-- IMAGE SECTION -->
+    <section class="gallery">
+        <img src="image1.jpg" alt="Beach Car 1">
+        <img src="image2.jpg" alt="Beach Car 2">
+        <img src="image3.jpg" alt="Beach Car 3">
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        Created by: Your Name 1 | Your Name 2 | Your Name 3
+    </footer>
+
+</body>
+</html>
