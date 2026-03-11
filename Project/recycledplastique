@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Beach Car</title>
+
+<style>
+body{
+    margin:0;
+    font-family: Arial, Helvetica, sans-serif;
+    background:#f4f4f4;
+}
+
+/* Title section with flowing gradient */
+header{
+    text-align:center;
+    padding:80px 20px;
+    color:white;
+    font-size:60px;
+    font-weight:bold;
+    background: linear-gradient(-45deg, #0099ff, #00c3ff, #ffd54f, #ffeb99);
+    background-size:400% 400%;
+    animation: oceanSand 10s ease infinite;
+}
+
+/* Gradient animation */
+@keyframes oceanSand{
+    0%{background-position:0% 50%;}
+    50%{background-position:100% 50%;}
+    100%{background-position:0% 50%;}
+}
+
+/* Description */
+.description{
+    max-width:900px;
+    margin:40px auto;
+    padding:20px;
+    font-size:18px;
+    line-height:1.6;
+    text-align:center;
+}
+
+/* Image gallery */
+.gallery{
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px,1fr));
+    gap:20px;
+    max-width:1000px;
+    margin:40px auto;
+    padding:20px;
+}
+
+.gallery img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.2);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+Beach Car
+</header>
+
+<section class="description">
+<p>
+Write your project description here.  
+Explain what the Beach Car is, its features, why it is special, and anything else you want visitors to know.
+</p>
+</section>
+
+<section class="gallery">
+<img src="image1.jpg" alt="Beach Car Image 1">
+<img src="image2.jpg" alt="Beach Car Image 2">
+<img src="image3.jpg" alt="Beach Car Image 3">
+<img src="image4.jpg" alt="Beach Car Image 4">
+<img src="image5.jpg" alt="Beach Car Image 5">
+</section>
+
+</body>
+</html>
